@@ -1,1 +1,1 @@
-Welcome to the npm wiki!
+Welcome to the https://github.com/Cristie/npm[npm] Wiki.
