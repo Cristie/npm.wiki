@@ -1,3 +1,3 @@
 Welcome to the https://github.com/Cristie/npm[npm] Wiki.
 
-My name is spelled incorrectly https://www.npmjs.com/package/ristie[ristie on NPM] 
+Although my name is spelled incorrectly https://www.npmjs.com/package/ristie[ristie on NPM], I have NO fears about it because I do not use NPM. 
