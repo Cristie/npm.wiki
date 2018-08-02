@@ -1,3 +1,5 @@
 Welcome to the https://github.com/Cristie/npm[npm] Wiki.
 
-Although my name is spelled incorrectly https://www.npmjs.com/package/ristie[ristie on npm], I have NO fears about it because I do not use https://github.com/Cristie/npm[npm] as a package manager for JavaScript. 
+https://www.npmjs.com/package/ristie[Cristie on npm]
+
+Copyright(c) Christine Sindelar. All Rights Reserved. 
